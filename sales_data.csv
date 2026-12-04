@@ -1,0 +1,13 @@
+Order_ID,Date,City,Category,Product,Quantity,Sales
+1001,2025-01-05,Kota,Electronics,Laptop,1,55000
+1002,2025-01-08,Jaipur,Accessories,Mouse,3,1200
+1003,2025-01-12,Kota,Electronics,Mobile,2,50000
+1004,2025-01-15,Delhi,Accessories,Keyboard,2,1800
+1005,2025-02-03,Jaipur,Electronics,Laptop,1,60000
+1006,2025-02-10,Kota,Accessories,Mouse,5,2000
+1007,2025-02-18,Delhi,Electronics,Mobile,3,72000
+1008,2025-02-25,Kota,Electronics,Laptop,2,110000
+1009,2025-03-04,Jaipur,Accessories,Keyboard,4,3600
+1010,2025-03-12,Delhi,Electronics,Laptop,1,58000
+1011,2025-03-20,Kota,Accessories,Mouse,6,2400
+1012,2025-03-28,Jaipur,Electronics,Mobile,2,48000
